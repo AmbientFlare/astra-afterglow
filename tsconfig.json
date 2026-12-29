@@ -1,0 +1,2 @@
+{"compilerOptions":{"target":"ES2022","module":"ESNext","moduleResolution":"bundler","lib":["ES2022","DOM","DOM.Iterable"],"jsx":"react-jsx","strict":true,"noEmit":true,"skipLibCheck":true,"resolveJsonModule":true,"types":["chrome"],
+"paths":{"@tv/*":["./src/tv/*"],"@amazon-devices/react-native-async-storage__async-storage":["./src/shims/asyncStorage.ts"],"@astra-music/tailnet":["./src/shims/tailnet.ts"]}},"include":["src","tests","vite.config.ts"]}

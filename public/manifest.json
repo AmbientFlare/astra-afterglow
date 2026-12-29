@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Astra Afterglow",
+  "version": "0.9.0",
+  "description": "Play music from your own server, with visuals.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Astra Afterglow",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "permissions": [
+    "unlimitedStorage"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

@@ -1,0 +1,32 @@
+/* Familiar, closest to Spotify: library on the left, what's playing along the bottom. */
+.app[data-look='familiar']:not([data-page='player']) {
+  grid-template: 'nav main' minmax(0, 1fr) 'bar bar' auto / 220px minmax(0, 1fr);
+  background: linear-gradient(#3b3230, var(--bg) 60%);
+}
+[data-look='familiar'] > nav { background: var(--panel); border-radius: 12px; margin: 14px 0 14px 14px; padding: 12px 8px; display: flex; flex-direction: column; gap: 2px; overflow: auto; }
+[data-look='familiar'] > nav button { background: none; text-align: left; padding: 10px 14px; }
+[data-look='familiar'] > nav button:hover { background: var(--button); }
+[data-look='familiar'] > nav button[aria-current] { background: #fff; color: #111; }
+[data-look='familiar'] .bar { min-height: var(--bar); background: rgb(0 0 0 / 0.72); display: grid; grid-template-columns: 1fr minmax(320px, 1.6fr) 1fr; align-items: center; gap: 20px; padding: 10px 20px; }
+.bar .now { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; text-align: left; background: none; padding: 4px; min-width: 0; }
+.bar .now .cover { grid-row: 1 / span 2; font-size: 22px; }
+.bar .now .name { align-self: end; }
+.bar .now .detail { font-weight: 400; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar .middle { min-width: 0; display: grid; justify-items: center; }
+.bar .right { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+.bar .song-buttons .icon { width: 34px; height: 34px; }
+.bar .song-buttons :is(.play, .pause) { width: 40px; height: 40px; }
+
+[data-look='familiar'] .quick .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+[data-look='familiar'] .quick button { display: flex; align-items: center; gap: 14px; background: var(--button); overflow: hidden; }
+[data-look='familiar'] .quick .cover { width: 64px; border-radius: 0; flex: none; font-size: 24px; }
+[data-look='familiar'] .quick .name { margin: 0; }
+[data-look='familiar'] .quick .detail { display: none; }
+
+[data-look='familiar'] .player .controls {
+  grid-template: 'head lyrics' auto 'song lyrics' minmax(0, 1fr) 'bottom bottom' auto / minmax(0, 1fr) minmax(0, 34%);
+  background: linear-gradient(transparent 25%, rgb(8 8 10 / 0.88) 80%);
+}
+[data-look='familiar'] .player .song { align-self: end; display: grid; grid-template-columns: clamp(120px, 14vw, 240px) minmax(0, 1fr); gap: 24px; align-items: end; }
+[data-look='familiar'] .player h1 { font-size: clamp(32px, 4.4vw, 84px); }
+[data-look='familiar'] .lyrics .lines { font-size: clamp(17px, 1.5vw, 28px); }
