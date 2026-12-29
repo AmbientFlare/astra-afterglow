@@ -2,8 +2,8 @@
 
 Version 1.0
 
-This is an agreement between you and Ambient Flare ("we"), about the code, texts, pictures and other
-work you send to the Astra Afterglow project (your "contributions"). You agree to it by writing "I have
+This is an agreement between you and Blueprint Business Consulting LLC, an Oregon company ("we"), about
+the code, texts, pictures and other work you send to the Astra Afterglow project (your "contributions"). You agree to it by writing "I have
 read the Contributor License Agreement and I agree to it" in a pull request.
 
 1. **You keep your copyright.** You may use your contributions for anything else you like.

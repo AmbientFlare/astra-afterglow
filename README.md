@@ -137,8 +137,8 @@ Astra Afterglow is open source under the [GNU AGPL, version 3](LICENSE). You can
 share it. If you give people a changed version, or let them use one over a network, you must offer
 them its source code under the same license.
 
-**Want to use it in a closed product?** You need a commercial license from Ambient Flare. Write to
-admin@ambientflare.com.
+**Want to use it in a closed product?** You need a commercial license from Blueprint Business
+Consulting LLC. Write to admin@ambientflare.com.
 
 The software it contains from others is listed in [NOTICES](public/NOTICES.txt).
 
