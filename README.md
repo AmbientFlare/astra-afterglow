@@ -1,6 +1,6 @@
 # Astra Afterglow for the browser
 
-**[Website](https://watchastra.com/afterglow/)** · **[Download](https://github.com/AmbientFlare/astra-afterglow/releases/latest)** · **[Privacy](https://watchastra.com/afterglow/privacy/)**
+**[Website](https://watchastra.com/afterglow/)** · **[Chrome Web Store](https://chromewebstore.google.com/detail/astra-afterglow/ppcjkkdeolpfakpjnfmhpmlimhokhefd)** · **[Download](https://github.com/AmbientFlare/astra-afterglow/releases/latest)** · **[Privacy](https://watchastra.com/afterglow/privacy/)**
 
 ![Advanced DJ: two decks with a mixer between them](docs/images/advanced-dj.png)
 
@@ -8,12 +8,16 @@ A music player for your own music server, with visuals that move to the beat.
 Use it at your desk, or put the visuals on a projector and the music through the
 PA. It is a plugin for Chrome, Edge and Firefox.
 
-This is an early version. It is waiting for review in the Chrome Web Store and is not in the
-Firefox store yet.
+This is an early version. It is in the Chrome Web Store, and not in the Firefox store yet.
 
 ## Install it
 
 **Chrome, Edge, Brave and other Chromium browsers**
+
+Add it from the [Chrome Web Store](https://chromewebstore.google.com/detail/astra-afterglow/ppcjkkdeolpfakpjnfmhpmlimhokhefd). New versions install by themselves. Edge may first ask
+you to allow extensions from other stores.
+
+**Chromium browsers, without the store**
 
 1. Download `astra-afterglow-chrome.zip` from the
    [latest release](https://github.com/AmbientFlare/astra-afterglow/releases/latest) or from
