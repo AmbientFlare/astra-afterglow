@@ -8,15 +8,17 @@ A music player for your own music server, with visuals that move to the beat.
 Use it at your desk, or put the visuals on a projector and the music through the
 PA. It is a plugin for Chrome, Edge and Firefox.
 
-This is an early version. It is not in the browser stores yet.
+This is an early version. It is waiting for review in the Chrome Web Store and is not in the
+Firefox store yet.
 
 ## Install it
 
 **Chrome, Edge, Brave and other Chromium browsers**
 
 1. Download `astra-afterglow-chrome.zip` from the
-   [latest release](https://github.com/AmbientFlare/astra-afterglow/releases/latest) and unpack it
-   in a folder you will keep.
+   [latest release](https://github.com/AmbientFlare/astra-afterglow/releases/latest) or from
+   [watchastra.com](https://watchastra.com/afterglow/#download), and unpack it in a folder you
+   will keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Choose **Load unpacked** and pick that folder.
 

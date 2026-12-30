@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Astra Afterglow",
   "version": "0.9.0",
-  "description": "Play music from your own server, with visuals.",
+  "description": "Play your own music, with visuals that move to the beat. For your desk, a party or a projector.",
   "action": {
     "default_popup": "popup.html",
     "default_title": "Astra Afterglow",
